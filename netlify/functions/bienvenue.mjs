@@ -27,7 +27,7 @@ export default async (request) => {
 
     return new Response(
       JSON.stringify({
-        message: `Bonjour ${nom} ! Votre demande a été traitée par le serveur Cloud.`
+        message: `Bonjour ${nom} ! Votre demande a été traitée par le serveur Cloud le ${new Date().toLocaleString("fr-FR", { timeZone: "Africa/Casablanca" })}.`
       }),
       {
         status: 200,
